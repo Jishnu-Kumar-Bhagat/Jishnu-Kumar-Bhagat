@@ -1,1 +1,97 @@
-Hi,I am Jishnu Kumar Bhagat, I’m a B.Tech Computer Science Core student , passionate about building smart and impactful tech solutions. I’m currently focused on strengthening my programming, problem-solving, and core CS fundamentals while exploring AI, machine learning and deep learning concepts. I aim to develop intelligent systems that solve real-world problems.
+<div align="center">
+
+# Hi 👋, I'm Jishnu Kumar Bhagat
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=B.Tech+CSE+Student+at+VIT+Bhopal;Aspiring+AI+Engineer;Future+Software+Developer;Learning+Today+Building+Tomorrow;Always+Building+Something+New" />
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="60%">
+
+## 👨‍💻 About Me
+
+```bash
+root@jishnu:~$ whoami
+
+🎓 B.Tech CSE @ VIT Bhopal University
+
+🤖 Interested in Artificial Intelligence
+
+💻 Learning Software Development
+
+🚀 Building Projects & Sharpening Skills
+
+📚 Currently Learning:
+   Python | Java | JavaScript
+
+🛠 Working With:
+   HTML | CSS | Git | GitHub
+
+🎯 Mission:
+   Become a skilled AI Engineer
+   and Software Developer
+```
+
+</td>
+
+<td width="40%">
+
+<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="350">
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,git,github,vscode" />
+</p>
+
+---
+
+## 🌱 Currently Exploring
+
+* 🤖 Artificial Intelligence & Machine Learning
+* 📚 Data Structures & Algorithms
+* 🌐 Full Stack Development
+* ⚡ Problem Solving
+* 🚀 Open Source & Real World Projects
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/jishnu-kumar-bhagat-b97937362">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+</p>
+
+---
+
+## 📈 Profile Views
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Jishnu-Kumar-Bhagat&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+
+</p>
+
+---
+
+<div align="center">
+
+### 🚀 Learning Today. Building Tomorrow.
+
+*"The best way to predict the future is to create it."*
+
+</div>
