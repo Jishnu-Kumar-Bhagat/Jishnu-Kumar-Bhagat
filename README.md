@@ -1,8 +1,9 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=220&section=header&text=Jishnu%20Kumar%20Bhagat&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20in%20Progress&descAlignY=58"/>
 <div align="center">
 
 # Hi 👋, I'm Jishnu Kumar Bhagat
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=B.Tech+CSE+Student+at+VIT+Bhopal;Aspiring+AI+Engineer;Future+Software+Developer;Learning+Today+Building+Tomorrow;Always+Building+Something+New" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=B.Tech+CSE+Student+at+VIT+Bhopal;AI+Engineer+in+Progress;Future+Software+Developer;Learning+Today+Building+Tomorrow;Always+Building+Something+New" />
 
 </div>
 
@@ -40,7 +41,7 @@ root@jishnu:~$ whoami
 
 <td width="40%">
 
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="350">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350">
 
 </td>
 </tr>
