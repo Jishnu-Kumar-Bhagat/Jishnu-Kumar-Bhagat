@@ -52,7 +52,7 @@ root@jishnu:~$ whoami
 ## 🚀 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,java,html,css,git,github,vscode" />
 </p>
 
 ---
